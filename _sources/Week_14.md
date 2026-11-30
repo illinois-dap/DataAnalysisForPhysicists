@@ -7,7 +7,7 @@ You will learn about bias and blind analysis
 * Learn about bias and blind analysis
 
 ## *Lecture Materials*
-* [Slides](https://docs.google.com/presentation/d/1yBaHFYOQ7BzZPR7R-HRU_ouvaVQRKMoTcCk4VrsVtjw/edit?usp=sharing)
+* [Slides](https://docs.google.com/presentation/d/1Sud2pyUvYFjLr7GKa3ZmkO_3NEcaGW-8yXuHmGkUvoY/edit?usp=sharing)
 * {doc}`lectures/BiasBlindAnalysis`
 
 ## *Homework Assignment*
