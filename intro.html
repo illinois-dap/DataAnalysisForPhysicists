@@ -1,13 +1,12 @@
 
-
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="" >
+<html lang="en" data-content_root="./" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <title>Data Analysis for Physics &#8212; PHYS 398 DAP</title>
   
@@ -15,92 +14,85 @@
   
   <script data-cfasync="false">
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=5b4479735964841361fd" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=5b4479735964841361fd" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=5b4479735964841361fd" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
   
-  <link href="_static/vendor/fontawesome/6.1.2/css/all.min.css?digest=5b4479735964841361fd" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.1.2/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" href="_static/styles/sphinx-book-theme.css?digest=14f4ca6b54d191a8c7657f6c759bf11a5fb86285" type="text/css" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css" />
-    <link rel="stylesheet" type="text/css" href="_static/copybutton.css" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
-    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css" />
-    <link rel="stylesheet" type="text/css" href="_static/design-style.4045f2051d55cab465a707391d5b2007.min.css" />
-  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=5b4479735964841361fd" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=5b4479735964841361fd" />
-  <script src="_static/vendor/fontawesome/6.1.2/js/all.min.js?digest=5b4479735964841361fd"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
-    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
-    <script src="_static/_sphinx_javascript_frameworks_compat.js"></script>
-    <script src="_static/doctools.js"></script>
-    <script src="_static/clipboard.min.js"></script>
-    <script src="_static/copybutton.js"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?digest=5a5c038af52cf7bc1a1ec88eea08e6366ee68824"></script>
+    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js"></script>
-    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"
-const thebe_selector = ".thebe,.cell"
-const thebe_selector_input = "pre"
-const thebe_selector_output = ".output, .cell_output"
-</script>
-    <script async="async" src="_static/sphinx-thebe.js"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'intro';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
     <link rel="next" title="Course Introduction" href="_sources/Week_01.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
 
-  
-  
-  <a class="skip-link" href="#main-content">Skip to main content</a>
   
   <div id="pst-scroll-pixel-helper"></div>
-
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>
-    Back to top
-  </button>
-
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          name="__primary"
-          id="__primary"/>
-  <label class="overlay overlay-primary" for="__primary"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          name="__secondary"
-          id="__secondary"/>
-  <label class="overlay overlay-secondary" for="__secondary"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -108,7 +100,6 @@ const thebe_selector_output = ".output, .cell_output"
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -116,16 +107,71 @@ const thebe_selector_output = ".output, .cell_output"
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
   </div>
   
-    <nav class="bd-header navbar navbar-expand-lg bd-navbar">
-    </nav>
   
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
   <div class="bd-container">
     <div class="bd-container__inner bd-page-width">
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -140,6 +186,8 @@ const thebe_selector_output = ".output, .cell_output"
         <div class="sidebar-primary-item">
 
   
+    
+  
 
 <a class="navbar-brand logo" href="#">
   
@@ -153,11 +201,18 @@ const thebe_selector_output = ".output, .cell_output"
     
     
     <img src="_static/logo.png" class="logo__image only-light" alt="PHYS 398 DAP - Home"/>
-    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="PHYS 398 DAP - Home"/>`);</script>
+    <img src="_static/logo.png" class="logo__image only-dark pst-js-only" alt="PHYS 398 DAP - Home"/>
   
   
 </a></div>
-        <div class="sidebar-primary-item"><nav class="bd-links" id="bd-docs-nav" aria-label="Main">
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
         <ul class="nav bd-sidenav bd-sidenav__home-link">
@@ -168,14 +223,14 @@ const thebe_selector_output = ".output, .cell_output"
             </li>
         </ul>
         <ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_01.html"><span style="color: blue;"><b>Course Introduction</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-1"><i class="fa-solid fa-chevron-down"></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_01.html"><span style="color: blue;"><b>Course Introduction</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1vq4b3zxrhEMJbfeCH52hufBbXvTwhufEXdSs8mWY2ec/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/JupyterNumpy.html">Jupyter Notebooks and Numerical Python</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/Pandas.html">Handling Data</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/homework/Homework_01.html">Homework 01: Numerical python and data handling</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_02.html"><span style="color: blue;"><b>Probability Theory</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-2"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_02.html"><span style="color: blue;"><b>Probability Theory</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1fxUZ9nOM9RtQYOGHNl7qQPq2yX_YYokqfyaQvOMRIHY/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/ProbabilityTheory.html">Probability Theory</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/ProbabilityTheory2.html"><span style="color:Orange">Bayes’ Rule</span></a></li>
@@ -185,15 +240,15 @@ const thebe_selector_output = ".output, .cell_output"
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/Visualization.html">Visualizing Data</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/homework/Homework_02.html">Homework 02: Probability Theory</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_03.html"><span style="color: blue;"><b>Important Probability Distributions</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-3"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_03.html"><span style="color: blue;"><b>Important Probability Distributions</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/162LeNpOREjgB2dSaUUs369-KLCTafVjscWL6jGIEQ94/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/ProbabilityDistributions.html">Important Probability Distributions</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/CentralLimitTheorem.html">Central Limit Theorem</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/homework/Homework_03.html">Homework 03: Important Probability Distributions</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_04.html"><span style="color: blue;"><b>Theory of Estimators</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-4"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_04.html"><span style="color: blue;"><b>Theory of Estimators</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1rIkCqC0TgwbDADqCD4WVhQYjTC18wLsXKzFgemI5p30/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/Statistics.html">Statistics</a></li>
 
@@ -201,14 +256,14 @@ const thebe_selector_output = ".output, .cell_output"
 
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/Statistics2.html"><span style="color:LightGreen">Uncertainties on the Mean</span></a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_05.html"><span style="color: blue;"><b>Estimating Probability Density from Data</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-5"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_05.html"><span style="color: blue;"><b>Estimating Probability Density from Data</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1y7zT3bz7simKqefCd54S9kba3tNw0pO7-0FajWPP27Y/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/Density.html">Estimating Probability Density from Data</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/homework/Homework_05.html">Homework 05: Kernel Density Estimation</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_06.html"><span style="color: blue;"><b>Statistics and Sources of Uncertainty</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-6"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_06.html"><span style="color: blue;"><b>Statistics and Sources of Uncertainty</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/12TS8EaTSQPM-6EQGT8PUVKfycVTMA2Tf0HwmhBz-uXY/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/UncertaintiesandFitting.html">Fitting</a></li>
 
@@ -216,15 +271,15 @@ const thebe_selector_output = ".output, .cell_output"
 
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/Fitting2.html">Fitting, part 2</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_07.html"><span style="color: blue;"><b>Frequentist and Bayesian Methods</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-7"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_07.html"><span style="color: blue;"><b>Frequentist and Bayesian Methods</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1i9vv4J9iaAeiDIbI7y46tcSdteM9js9uiNpy5j2mF0E/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/FrequentistBayesian.html">Frequentist and Bayesian Methods</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/MCMC.html">Markov Chain Monte Carlo in Practice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/homework/Homework_07.html">Homework 07: Bayesian Statistics and MCMC</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Project_01.html"><span style="color: blue;"><b>Project 01</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-8"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Project_01.html"><span style="color: blue;"><b>Project 01</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="_sources/projects/Project_01_HiggsTauTau.html">Higgs Boson Decaying to Tau Leptons</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/projects/Project_01_ExoticParticles.html">Searching for Exotic Particles</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/projects/Project_01_GalaxyZoo.html">Galaxy Zoo</a></li>
@@ -232,15 +287,15 @@ const thebe_selector_output = ".output, .cell_output"
 <li class="toctree-l2"><a class="reference internal" href="_sources/projects/Project_01_Tornadoes.html">Tornadoes</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/projects/Project_01_Networking.html">Networking</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_08.html"><span style="color: blue;"><b>Stochastic Processes, Markov Chains &amp; Variational Inference</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-9"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_08.html"><span style="color: blue;"><b>Stochastic Processes, Markov Chains &amp; Variational Inference</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1L4UQPP-3EntdFerMZV4UGhH1MOSXr13ttZwns8kgA6Q/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/Markov.html">Stochastic Processes and Markov-Chain Theory</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/Variational.html">Variational Inference</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/homework/Homework_08.html">Homework 08: Markov Chains</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_09.html"><span style="color: blue;"><b>Confidence Intervals and Hypothesis Testing</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-10"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_09.html"><span style="color: blue;"><b>Confidence Intervals and Hypothesis Testing</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1j82yCTrctslrjFAPirTx4uihFUmM8ammw2qPwThIPPY/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/ConfidenceIntervals.html">Confidence from Data</a></li>
 
@@ -249,8 +304,8 @@ const thebe_selector_output = ".output, .cell_output"
 
 
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_10.html"><span style="color: blue;"><b>Fourier methods</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-11" name="toctree-checkbox-11" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-11"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_10.html"><span style="color: blue;"><b>Fourier methods</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/132-j5XibZfUJi-74fDGiW7_EGEuJBNqfIoj0H52Lv7s/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/ConvolutionResponse.html">Convolution &amp; Response</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/ResponseConvolutionUnfolding.html">Unfolding</a></li>
@@ -258,44 +313,44 @@ const thebe_selector_output = ".output, .cell_output"
 
 
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_11.html"><span style="color: blue;"><b>Response, Convolution and Unfolding</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-12"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_11.html"><span style="color: blue;"><b>Response, Convolution and Unfolding</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1QbUPr2X_PZhAqpmmaUbotf66ijRqWDMDhFSeREr3GY4/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/FourierMethods.html">Fourier Methods</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/homework/Homework_11.html">Unfolding</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_12.html"><span style="color: blue;"><b>Time Series</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-13"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_12.html"><span style="color: blue;"><b>Time Series</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1YfS8VFVGFZOIyf3ktE4a752tTy7XCAgWBATPeIt3Q9s/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/TimeSeries.html">Time Series Analysis</a></li>
 
 <li class="toctree-l2"><a class="reference internal" href="_sources/homework/Homework_12.html">Homework 12: Time Series Analysis of Projectile Data</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Project_02.html"><span style="color: blue;"><b>Project 02</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-14"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Project_02.html"><span style="color: blue;"><b>Project 02</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="_sources/projects/Project_02_HiggsTauTau.html"><em><strong><span style="color:Yellow">Higgs Boson Decaying to Tau Leptons</span></strong></em></a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/projects/Project_02_ExoticParticles.html"><em><strong><span style="color:Yellow">Searching for Exotic Particles</span></strong></em></a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/projects/Project_02_GalaxyZoo.html"><em><strong><span style="color:Yellow">Galaxy Zoo</span></strong></em></a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/projects/Project_02_NuclearGeometryQGP.html">Nuclear Geometry and Characterization of the Quark Gluon Plasma</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/projects/Project_02_SpinGlass.html">Simulated Annealing and application on Spin Glass Systems</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_13.html"><span style="color: blue;"><b>Monte Carlo and Sampling Methods</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-15"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_13.html"><span style="color: blue;"><b>Monte Carlo and Sampling Methods</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1dzBzUDiL8J8xmn-9igHU7n4dmCu_rigLaptJKCHzH88/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/MonteCarloSamplingMethods.html">Monte Carlo and Sampling Methods</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/homework/Homework_13.html">Assignment 13: Monte Carlo Integration and Sampling Methods</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_14.html"><span style="color: blue;"><b>Bias and Blind Analysis</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-16"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_14.html"><span style="color: blue;"><b>Bias and Blind Analysis</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1M-kEhd9YPDOOkuDhTRS9oHY9yUnq9xLuu0Gl4I-5yeo/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/BiasBlindAnalysis.html">Bias and Blind Analysis</a></li>
 </ul>
-</li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_15.html"><span style="color: blue;"><b>Machine Learning Methods</b></span></a><input class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-17"><i class="fa-solid fa-chevron-down"></i></label><ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="_sources/Week_15.html"><span style="color: blue;"><b>Machine Learning Methods</b></span></a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference external" href="https://docs.google.com/presentation/d/1YTYGG6R_LapMASxfeEXcyFiyXYy1e73vxpjJ0E9VyvE/edit?usp=sharing">Slides</a></li>
 <li class="toctree-l2"><a class="reference internal" href="_sources/lectures/MachineLearningMethodsInference.html">Deep Learning</a></li>
 </ul>
-</li>
+</details></li>
 </ul>
 
     </div>
@@ -304,14 +359,19 @@ const thebe_selector_output = ".output, .cell_output"
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
       
-      <main id="main-content" class="bd-main">
+      <main id="main-content" class="bd-main" role="main">
         
         
 
@@ -320,14 +380,14 @@ const thebe_selector_output = ".output, .cell_output"
           <div class="bd-content">
             <div class="bd-article-container">
               
-              <div class="bd-header-article">
+              <div class="bd-header-article d-print-none">
 <div class="header-article-items header-article__inner">
   
     <div class="header-article-items__start">
       
-        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
   <span class="fa-solid fa-bars"></span>
-</label></div>
+</button></div>
       
     </div>
   
@@ -404,7 +464,7 @@ const thebe_selector_output = ".output, .cell_output"
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -418,27 +478,19 @@ const thebe_selector_output = ".output, .cell_output"
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
-</label>
+</button>
 </div></div>
       
     </div>
@@ -458,34 +510,34 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-calendar-span"><span style="color:Red">Calendar</span></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-overview-span"><span style="color:Red">Overview</span></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-course-logistics-span"><span style="color:Red">Course Logistics</span></a><ul class="nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#calendar"><span style="color:Red">Calendar</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview"><span style="color:Red">Overview</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#course-logistics"><span style="color:Red">Course Logistics</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#format">Format</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#instructors">Instructors</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-online-tools-span"><span style="color:Red">Online Tools</span></a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#online-tools"><span style="color:Red">Online Tools</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#google-colab">Google Colab</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gradescope">Gradescope</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-coursework-span"><span style="color:Red">Coursework</span></a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coursework"><span style="color:Red">Coursework</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#homework-assignments">Homework Assignments</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#projects">Projects</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-grading-span"><span style="color:Red">Grading</span></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-policies-span"><span style="color:Red">Policies</span></a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#grading"><span style="color:Red">Grading</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#policies"><span style="color:Red">Policies</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#about-using-code-you-find-on-the-web-or-generative-ai-for-homework-and-projects">About using code you find on the web or generative AI for homework and projects</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#academic-integrity">Academic Integrity</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sexual-misconduct-reporting-obligation">Sexual Misconduct Reporting Obligation</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-mental-health-services-span"><span style="color:Red">Mental Health Services</span></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-students-with-disabilities-span"><span style="color:Red">Students with Disabilities</span></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-resources-span"><span style="color:Red">Resources</span></a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mental-health-services"><span style="color:Red">Mental Health Services</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#students-with-disabilities"><span style="color:Red">Students with Disabilities</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resources"><span style="color:Red">Resources</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#useful-references">Useful references</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-guides">Quick guides</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tools">Tools</a><ul class="nav section-nav flex-column">
@@ -495,7 +547,7 @@ document.write(`
 </li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-acknowledgements-span"><span style="color:Red">Acknowledgements</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#acknowledgements"><span style="color:Red">Acknowledgements</span></a></li>
 </ul>
             </nav>
         </div>
@@ -505,10 +557,10 @@ document.write(`
               
                 
 <div id="searchbox"></div>
-                <article class="bd-article" role="main">
+                <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="span-style-color-blue-data-analysis-for-physics-span">
-<h1><span style="color:Blue"><strong>Data Analysis for Physics</strong></span><a class="headerlink" href="#span-style-color-blue-data-analysis-for-physics-span" title="Permalink to this heading">#</a></h1>
+  <section class="tex2jax_ignore mathjax_ignore" id="data-analysis-for-physics">
+<h1><span style="color:Blue"><strong>Data Analysis for Physics</strong></span><a class="headerlink" href="#data-analysis-for-physics" title="Link to this heading">#</a></h1>
 <p><font size="6"> <strong>Physics 360 DAP</strong>   <em>Fall 2026</em> </font></p>
 <ul class="simple">
 <li><p><em>Instructors:</em></p>
@@ -524,10 +576,10 @@ document.write(`
 </li>
 <li><p>3 credit hours</p></li>
 </ul>
-<section id="span-style-color-red-calendar-span">
-<h2><span style="color:Red">Calendar</span><a class="headerlink" href="#span-style-color-red-calendar-span" title="Permalink to this heading">#</a></h2>
+<section id="calendar">
+<h2><span style="color:Red">Calendar</span><a class="headerlink" href="#calendar" title="Link to this heading">#</a></h2>
 <p><strong>Note</strong>: <em>This schedule will evolve throughout the semester</em></p>
-<table class="table">
+<div class="pst-scrollable-table-container"><table class="table">
 <thead>
 <tr class="row-odd"><th class="head"><p>Week</p></th>
 <th class="head"><p>Topic</p></th>
@@ -538,67 +590,67 @@ document.write(`
 <tbody>
 <tr class="row-even"><td><p>Aug 24</p></td>
 <td><p><a class="reference internal" href="_sources/Week_01.html"><span class="doc">Course Introduction</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_01.html"><span class="doc std std-doc">HW 01</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_01.html"><span class="std std-doc">HW 01</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-odd"><td><p>Aug 31</p></td>
 <td><p><a class="reference internal" href="_sources/Week_02.html"><span class="doc">Probability Theory</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_02.html"><span class="doc std std-doc">HW 02</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_02.html"><span class="std std-doc">HW 02</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-even"><td><p>Sep 07</p></td>
 <td><p><a class="reference internal" href="_sources/Week_03.html"><span class="doc">Important Probability Distributions</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_03.html"><span class="doc std std-doc">HW 03</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_03.html"><span class="std std-doc">HW 03</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-odd"><td><p>Sep 14</p></td>
 <td><p><a class="reference internal" href="_sources/Week_04.html"><span class="doc">Theory of Estimators</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_04.html"><span class="doc std std-doc">HW 04</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_04.html"><span class="std std-doc">HW 04</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-even"><td><p>Sep 21</p></td>
 <td><p><a class="reference internal" href="_sources/Week_06.html"><span class="doc">Statistics and Sources of Uncertainty</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_06.html"><span class="doc std std-doc">HW 05</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_06.html"><span class="std std-doc">HW 05</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-odd"><td><p>Sep 28</p></td>
 <td><p><a class="reference internal" href="_sources/Week_05.html"><span class="doc">Estimating Probability Density from Data</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_05.html"><span class="doc std std-doc">HW 06</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_05.html"><span class="std std-doc">HW 06</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-even"><td><p>Oct 05</p></td>
 <td><p><a class="reference internal" href="_sources/Week_07.html"><span class="doc">Frequentist and Bayesian Methods</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_07.html"><span class="doc std std-doc">HW 07</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_07.html"><span class="std std-doc">HW 07</span></a></p></td>
 <td><p><a class="reference internal" href="_sources/Project_01.html"><span class="doc">Project 01</span></a></p></td>
 </tr>
 <tr class="row-odd"><td><p>Oct 12</p></td>
 <td><p><a class="reference internal" href="_sources/Week_08.html"><span class="doc">Stochastic Processes, Markov Chains &amp; Variational Inference</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_08.html"><span class="doc std std-doc">HW 08</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_08.html"><span class="std std-doc">HW 08</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-even"><td><p>Oct 19</p></td>
 <td><p><a class="reference internal" href="_sources/Week_09.html"><span class="doc">Confidence Intervals and Hypothesis Testing</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_09.html"><span class="doc std std-doc">HW 09</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_09.html"><span class="std std-doc">HW 09</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-odd"><td><p>Oct 26</p></td>
 <td><p><a class="reference internal" href="_sources/Week_10.html"><span class="doc">Fourier methods</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_10.html"><span class="doc std std-doc">HW 10</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_10.html"><span class="std std-doc">HW 10</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-even"><td><p>Nov 02</p></td>
 <td><p><a class="reference internal" href="_sources/Week_11.html"><span class="doc">Response, Convolution and Unfolding</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_11.html"><span class="doc std std-doc">HW 11</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_11.html"><span class="std std-doc">HW 11</span></a></p></td>
 <td><p><a class="reference internal" href="_sources/Project_02.html"><span class="doc">Project 02</span></a></p></td>
 </tr>
 <tr class="row-odd"><td><p>Nov 09</p></td>
 <td><p><a class="reference internal" href="_sources/Week_12.html"><span class="doc">Time Series</span></a></p></td>
-<td><p><a class="reference internal" href="_sources/homework/Homework_12.html"><span class="doc std std-doc">HW 12</span></a></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_12.html"><span class="std std-doc">HW 12</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-even"><td><p>Nov 16</p></td>
 <td><p><a class="reference internal" href="_sources/Week_13.html"><span class="doc">Monte Carlo and Sampling Methods</span></a></p></td>
-<td><p><span class="xref myst">HW 13</span></p></td>
+<td><p><a class="reference internal" href="_sources/homework/Homework_13.html"><span class="std std-doc">HW 13</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-odd"><td><p>Nov 23</p></td>
@@ -608,7 +660,7 @@ document.write(`
 </tr>
 <tr class="row-even"><td><p>Nove 30</p></td>
 <td><p><a class="reference internal" href="_sources/Week_14.html"><span class="doc">Bias and Blind Analysis</span></a></p></td>
-<td><p><span class="xref myst">HW 14</span></p></td>
+<td><p><a class="reference internal" href="#"><span class="xref myst">HW 14</span></a></p></td>
 <td><p></p></td>
 </tr>
 <tr class="row-odd"><td><p>Dec 07</p></td>
@@ -618,9 +670,10 @@ document.write(`
 </tr>
 </tbody>
 </table>
+</div>
 </section>
-<section id="span-style-color-red-overview-span">
-<h2><span style="color:Red">Overview</span><a class="headerlink" href="#span-style-color-red-overview-span" title="Permalink to this heading">#</a></h2>
+<section id="overview">
+<h2><span style="color:Red">Overview</span><a class="headerlink" href="#overview" title="Link to this heading">#</a></h2>
 <p>Welcome! Data are everywhere. Efficient data analysis leading to solid conclusions requires performant tools and rigorous mathematical techniques tethered by sound scientific methods.</p>
 <p>Maybe you have data and not sure how to analyze it. Maybe you are looking to make the most of your precious scientific data and derive sound conclusions not sure how. If so, this course is for you!</p>
 <p>This course is designed to provide students with an introduction to data analysis from a physics perspective. Upon completion of this course, students will learn to:</p>
@@ -630,18 +683,18 @@ document.write(`
 <li><p>Implement key analysis tasks such as parameter estimation, unfolding, auto/cross-correlation, confidence intervals, hypothesis testing, Monte Carlo simulation, and much more!</p></li>
 </ol>
 <p>This course material is largely independent of material in other physics classes.  Students should have taken Phys 211, 212 and 213.  There is no programming experience required.</p>
-<p>You can find more detail in the <span class="xref myst">Calendar</span> section on the specific topics that will be covered in this course.</p>
+<p>You can find more detail in the <a class="reference internal" href="#calendar"><span class="xref myst">Calendar</span></a> section on the specific topics that will be covered in this course.</p>
 </section>
-<section id="span-style-color-red-course-logistics-span">
-<h2><span style="color:Red">Course Logistics</span><a class="headerlink" href="#span-style-color-red-course-logistics-span" title="Permalink to this heading">#</a></h2>
+<section id="course-logistics">
+<h2><span style="color:Red">Course Logistics</span><a class="headerlink" href="#course-logistics" title="Link to this heading">#</a></h2>
 <section id="format">
-<h3>Format<a class="headerlink" href="#format" title="Permalink to this heading">#</a></h3>
+<h3>Format<a class="headerlink" href="#format" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p>This course will consist of two meetings per week.  The class meetings will include lectures and practical work.</p></li>
 </ul>
 </section>
 <section id="instructors">
-<h3>Instructors<a class="headerlink" href="#instructors" title="Permalink to this heading">#</a></h3>
+<h3>Instructors<a class="headerlink" href="#instructors" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p>Professor <a class="reference external" href="http://heavyions.physics.illinois.edu">Anne Sickles</a></p>
 <ul>
@@ -655,23 +708,23 @@ document.write(`
 </ul>
 </section>
 </section>
-<section id="span-style-color-red-online-tools-span">
-<h2><span style="color:Red">Online Tools</span><a class="headerlink" href="#span-style-color-red-online-tools-span" title="Permalink to this heading">#</a></h2>
+<section id="online-tools">
+<h2><span style="color:Red">Online Tools</span><a class="headerlink" href="#online-tools" title="Link to this heading">#</a></h2>
 <p>There are several online tools you will need to use as part of this course.</p>
 <p>We will allow three grades lectures to be dropped over the course of the semester without impacting your grade.</p>
 <section id="google-colab">
-<h3>Google Colab<a class="headerlink" href="#google-colab" title="Permalink to this heading">#</a></h3>
+<h3>Google Colab<a class="headerlink" href="#google-colab" title="Link to this heading">#</a></h3>
 <p>Using <a class="reference external" href="https://colab.research.google.com">Google Colab</a>, you will be able to program your code in a Jupyter notebook and submit it for us to grade. Please sign in to your Illinois account.</p>
 </section>
 <section id="gradescope">
-<h3>Gradescope<a class="headerlink" href="#gradescope" title="Permalink to this heading">#</a></h3>
+<h3>Gradescope<a class="headerlink" href="#gradescope" title="Link to this heading">#</a></h3>
 <p>On <a class="reference external" href="https://www.gradescope.com">Gradescope</a>, you will submit your assignments and find your graded assignments.</p>
 </section>
 </section>
-<section id="span-style-color-red-coursework-span">
-<h2><span style="color:Red">Coursework</span><a class="headerlink" href="#span-style-color-red-coursework-span" title="Permalink to this heading">#</a></h2>
+<section id="coursework">
+<h2><span style="color:Red">Coursework</span><a class="headerlink" href="#coursework" title="Link to this heading">#</a></h2>
 <section id="homework-assignments">
-<h3>Homework Assignments<a class="headerlink" href="#homework-assignments" title="Permalink to this heading">#</a></h3>
+<h3>Homework Assignments<a class="headerlink" href="#homework-assignments" title="Link to this heading">#</a></h3>
 <p>You will be assigned weekly homework assignments that will put into practice what you learned in lecture for the week.</p>
 <ul class="simple">
 <li><p>You will work on the assignments both during the in-class session on Thursdays and as homework.</p></li>
@@ -683,7 +736,7 @@ document.write(`
 </ul>
 </section>
 <section id="projects">
-<h3>Projects<a class="headerlink" href="#projects" title="Permalink to this heading">#</a></h3>
+<h3>Projects<a class="headerlink" href="#projects" title="Link to this heading">#</a></h3>
 <p>At appropriate times throughout the course, you will select from a list of projects that involve demonstrating and extending your work in class by doing something cool and interesting in data analysys. You must work alone on this (i.e. without collaboration).</p>
 <p>For projects you will put together a Jupyter notebook that demonstrates your project. The notebook should have code and demonstrate the task but also be written in an expository way that other students could, in principle, read and learn from. It is submitted in an analogous way as the regular course assignments.</p>
 <p>Each project notebook must be submitted via Gradescope for grading.</p>
@@ -692,8 +745,8 @@ will be based on a one-on-one discussion of the project with the
 instructor.</p>
 </section>
 </section>
-<section id="span-style-color-red-grading-span">
-<h2><span style="color:Red">Grading</span><a class="headerlink" href="#span-style-color-red-grading-span" title="Permalink to this heading">#</a></h2>
+<section id="grading">
+<h2><span style="color:Red">Grading</span><a class="headerlink" href="#grading" title="Link to this heading">#</a></h2>
 <ul class="simple">
 <li><p>Class attendence and participation: 10%</p></li>
 <li><p>Homework: 65%</p></li>
@@ -720,28 +773,28 @@ based on the material from previous lectures.  3% will be given for turning in a
 the quality of the answer.  The questions will be based on the previous lectures and/or turned in homework assignments.
 The lowest three lecture scores from the semester will be dropped.  Please bring a pencil or pen to class.</p>
 </section>
-<section id="span-style-color-red-policies-span">
-<h2><span style="color:Red">Policies</span><a class="headerlink" href="#span-style-color-red-policies-span" title="Permalink to this heading">#</a></h2>
+<section id="policies">
+<h2><span style="color:Red">Policies</span><a class="headerlink" href="#policies" title="Link to this heading">#</a></h2>
 <section id="about-using-code-you-find-on-the-web-or-generative-ai-for-homework-and-projects">
-<h3>About using code you find on the web or generative AI for homework and projects<a class="headerlink" href="#about-using-code-you-find-on-the-web-or-generative-ai-for-homework-and-projects" title="Permalink to this heading">#</a></h3>
+<h3>About using code you find on the web or generative AI for homework and projects<a class="headerlink" href="#about-using-code-you-find-on-the-web-or-generative-ai-for-homework-and-projects" title="Link to this heading">#</a></h3>
 <p>In this course, you are fully responsible for all the code, solutions, and analyses that you submit. While tools like ChatGPT can be useful for brainstorming ideas or getting unstuck, they are not foolproof. If you rely on them to generate code or answers without fully understanding the underlying concepts, you’re likely to encounter errors, produce incorrect results, or answer the wrong question. Submitting work that you don’t fully understand or have not verified yourself will limit the benefit you get from the class. It’s essential to critically evaluate and thoroughly test any code or solutions you create, ensuring you grasp the underlying principles and techniques. This approach will help you develop the skills necessary for effective data analysis.</p>
 <p>Students must cite all references, including any code they have used that they did not write themselves. Failure to cite references will be considered an academic integrity violation and be pursued according to University policy, which may include receiving a failing grade on an assignment or in the entire course. Citations do not need to follow any specific format (such as ACM style, etc.) but should mention the author’s name and where the cited work can be found (including a URL, if applicable). In code, a citation can be left in a comment.</p>
 </section>
 <section id="academic-integrity">
-<h3>Academic Integrity<a class="headerlink" href="#academic-integrity" title="Permalink to this heading">#</a></h3>
+<h3>Academic Integrity<a class="headerlink" href="#academic-integrity" title="Link to this heading">#</a></h3>
 <p>You must never submit the work of someone else as your own. We understand that many of you will find it helpful to work with other students to master the course. But when you collaborate with your study group on homework assignments, you must be a full, active participant in developing the solutions that you submit for credit.</p>
 <p>It is cheating to receive answers from another student and then use them as your own. It is cheating to submit as your own work solutions that you find by searching on the worldwide web (though see “About using code you find on the web”) or using online tools such as ChatGPT, or by subscribing to an online service that suborns cheating. It is cheating—and a violation of U.S. copyright law—to give (or sell) course material to someone else who intends to redistribute and/or sell it.</p>
 <p>All activities in this course, are subject to the Academic Integrity rules as described in <a class="reference external" href="https://studentcode.illinois.edu/article1/part4/1-401">Article 1, Part 4, Academic Integrity</a>, of the <a class="reference external" href="https://studentcode.illinois.edu">Student Code</a>.</p>
 </section>
 <section id="sexual-misconduct-reporting-obligation">
-<h3>Sexual Misconduct Reporting Obligation<a class="headerlink" href="#sexual-misconduct-reporting-obligation" title="Permalink to this heading">#</a></h3>
+<h3>Sexual Misconduct Reporting Obligation<a class="headerlink" href="#sexual-misconduct-reporting-obligation" title="Link to this heading">#</a></h3>
 <p>The University of Illinois is committed to combating sexual misconduct. Faculty and staff members are required to report any instances of sexual misconduct to the University’s Title IX Office. In turn, an individual with the Title IX Office will provide information about rights and options, including accommodations, support services, the campus disciplinary process, and law enforcement options.</p>
 <p>A list of the designated University employees who, as counselors, confidential advisors, and medical professionals, do not have this reporting responsibility and can maintain confidentiality, can be found here: <a class="reference external" href="https://courses.grainger.illinois.edu/CS441/sp2022/syllabus.html">wecare.illinois.edu/resources/students/#confidential</a>.</p>
 <p>Other information about resources and reporting is available here: <a class="reference external" href="https://wecare.illinois.edu">https://wecare.illinois.edu</a> and <a class="reference external" href="https://wellness.illinois.edu/">https://wellness.illinois.edu</a>.</p>
 </section>
 </section>
-<section id="span-style-color-red-mental-health-services-span">
-<h2><span style="color:Red">Mental Health Services</span><a class="headerlink" href="#span-style-color-red-mental-health-services-span" title="Permalink to this heading">#</a></h2>
+<section id="mental-health-services">
+<h2><span style="color:Red">Mental Health Services</span><a class="headerlink" href="#mental-health-services" title="Link to this heading">#</a></h2>
 <p>Significant stress, mood changes, excessive worry, substance/alcohol misuse or interferences in eating or sleep can have an impact on academic performance, social development, and emotional wellbeing. The University of Illinois offers a variety of <a class="reference external" href="https://wellness.illinois.edu/">confidential services</a> including individual and group counseling, crisis intervention, psychiatric services, and specialized screenings which are covered through the Student Health Fee. If you or someone you know experiences any of the above mental health concerns, it is strongly encouraged to contact or visit any of the University’s resources provided below. Getting help is a smart and courageous thing to do for yourself and for those who care about you.</p>
 <ul class="simple">
 <li><p>Counseling Center (217) 333-3704</p></li>
@@ -751,21 +804,21 @@ The lowest three lecture scores from the semester will be dropped.  Please bring
 </ul>
 <p>If you are in immediate danger, call 911 *This statement is approved by the University of Illinois Counseling Center.</p>
 </section>
-<section id="span-style-color-red-students-with-disabilities-span">
-<h2><span style="color:Red">Students with Disabilities</span><a class="headerlink" href="#span-style-color-red-students-with-disabilities-span" title="Permalink to this heading">#</a></h2>
+<section id="students-with-disabilities">
+<h2><span style="color:Red">Students with Disabilities</span><a class="headerlink" href="#students-with-disabilities" title="Link to this heading">#</a></h2>
 <p>To obtain disability-related academic adjustments and/or auxiliary aids, students with disabilities must contact the course instructor and the Disability Resources and Educational Services (DRES) as soon as possible. To contact DRES, you may visit 1207 S. Oak St., Champaign, call 333-4603, e-mail <a class="reference external" href="mailto:disability&#37;&#52;&#48;illinois&#46;edu">disability<span>&#64;</span>illinois<span>&#46;</span>edu</a> or go to <a class="reference external" href="https://www.disability.illinois.edu">https://www.disability.illinois.edu</a>. If you are concerned you have a disability-related condition that is impacting your academic progress, there are academic screening appointments available that can help diagnosis a previously undiagnosed disability. You may access these by visiting the DRES website and selecting “Request an Academic Screening” at the bottom of the page.</p>
 </section>
-<section id="span-style-color-red-resources-span">
-<h2><span style="color:Red">Resources</span><a class="headerlink" href="#span-style-color-red-resources-span" title="Permalink to this heading">#</a></h2>
+<section id="resources">
+<h2><span style="color:Red">Resources</span><a class="headerlink" href="#resources" title="Link to this heading">#</a></h2>
 <section id="useful-references">
-<h3>Useful references<a class="headerlink" href="#useful-references" title="Permalink to this heading">#</a></h3>
+<h3>Useful references<a class="headerlink" href="#useful-references" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p><a class="reference external" href="https://wiki.python.org/moin/BeginnersGuide/Programmers">Python Programming Resources</a></p></li>
 <li><p><a class="reference external" href="https://developers.google.com/edu/python">Google’s Python Programming Class</a></p></li>
 </ul>
 </section>
 <section id="quick-guides">
-<h3>Quick guides<a class="headerlink" href="#quick-guides" title="Permalink to this heading">#</a></h3>
+<h3>Quick guides<a class="headerlink" href="#quick-guides" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p><a class="reference external" href="https://learncodethehardway.org/unix/bash_cheat_sheet.pdf">Linux Bash Shell</a></p></li>
 <li><p><a class="reference external" href="https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf">Github</a></p></li>
@@ -775,20 +828,20 @@ The lowest three lecture scores from the semester will be dropped.  Please bring
 </ul>
 </section>
 <section id="tools">
-<h3>Tools<a class="headerlink" href="#tools" title="Permalink to this heading">#</a></h3>
+<h3>Tools<a class="headerlink" href="#tools" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p>Sharing code snippets: <a class="reference external" href="https://gist.github.com/">gist.github.com</a></p></li>
 <li><p>Asking questions of broader development community: <a class="reference external" href="http://stackoverflow.com/">Stack Overflow</a></p></li>
 </ul>
 <section id="git-and-github">
-<h4><em>Git</em> and <em>GitHub</em><a class="headerlink" href="#git-and-github" title="Permalink to this heading">#</a></h4>
+<h4><em>Git</em> and <em>GitHub</em><a class="headerlink" href="#git-and-github" title="Link to this heading">#</a></h4>
 <ul class="simple">
 <li><p><a class="reference external" href="https://help.github.com/">Official GitHub Help</a></p></li>
 <li><p><a class="reference external" href="http://hackerhours.org/resources.html#github">Recommended resources</a></p></li>
 </ul>
 </section>
 <section id="project-jupyter">
-<h4><em>Project Jupyter</em><a class="headerlink" href="#project-jupyter" title="Permalink to this heading">#</a></h4>
+<h4><em>Project Jupyter</em><a class="headerlink" href="#project-jupyter" title="Link to this heading">#</a></h4>
 <ul class="simple">
 <li><p><a class="reference external" href="http://jupyter.org">Official site</a></p></li>
 <li><p><a class="reference external" href="https://nbviewer.jupyter.org">nbviewer</a></p></li>
@@ -796,8 +849,8 @@ The lowest three lecture scores from the semester will be dropped.  Please bring
 </section>
 </section>
 </section>
-<section id="span-style-color-red-acknowledgements-span">
-<h2><span style="color:Red">Acknowledgements</span><a class="headerlink" href="#span-style-color-red-acknowledgements-span" title="Permalink to this heading">#</a></h2>
+<section id="acknowledgements">
+<h2><span style="color:Red">Acknowledgements</span><a class="headerlink" href="#acknowledgements" title="Link to this heading">#</a></h2>
 <p>This course was developed by <a class="reference external" href="http://heavyions.physics.illinois.edu">Anne Sickles</a>, <a class="reference external" href="http://jpf.web.engr.illinois.edu">Jeff Filippini</a>, and <a class="reference external" href="https://msneubauer.github.io">Mark Neubauer</a>. It was first taught by <a class="reference external" href="http://heavyions.physics.illinois.edu">Anne Sickles</a> and <a class="reference external" href="https://msneubauer.github.io">Mark Neubauer</a> during the Fall 2023 semester.</p>
 </section>
 <div class="toctree-wrapper compound">
@@ -831,7 +884,7 @@ The lowest three lecture scores from the semester will be dropped.  Please bring
               
               
               
-                <footer class="prev-next-footer">
+                <footer class="prev-next-footer d-print-none">
                   
 <div class="prev-next-area">
     <a class="right-next"
@@ -850,41 +903,44 @@ The lowest three lecture scores from the semester will be dropped.  Please bring
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-calendar-span"><span style="color:Red">Calendar</span></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-overview-span"><span style="color:Red">Overview</span></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-course-logistics-span"><span style="color:Red">Course Logistics</span></a><ul class="nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#calendar"><span style="color:Red">Calendar</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#overview"><span style="color:Red">Overview</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#course-logistics"><span style="color:Red">Course Logistics</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#format">Format</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#instructors">Instructors</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-online-tools-span"><span style="color:Red">Online Tools</span></a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#online-tools"><span style="color:Red">Online Tools</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#google-colab">Google Colab</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#gradescope">Gradescope</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-coursework-span"><span style="color:Red">Coursework</span></a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coursework"><span style="color:Red">Coursework</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#homework-assignments">Homework Assignments</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#projects">Projects</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-grading-span"><span style="color:Red">Grading</span></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-policies-span"><span style="color:Red">Policies</span></a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#grading"><span style="color:Red">Grading</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#policies"><span style="color:Red">Policies</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#about-using-code-you-find-on-the-web-or-generative-ai-for-homework-and-projects">About using code you find on the web or generative AI for homework and projects</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#academic-integrity">Academic Integrity</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#sexual-misconduct-reporting-obligation">Sexual Misconduct Reporting Obligation</a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-mental-health-services-span"><span style="color:Red">Mental Health Services</span></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-students-with-disabilities-span"><span style="color:Red">Students with Disabilities</span></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-resources-span"><span style="color:Red">Resources</span></a><ul class="nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mental-health-services"><span style="color:Red">Mental Health Services</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#students-with-disabilities"><span style="color:Red">Students with Disabilities</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#resources"><span style="color:Red">Resources</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#useful-references">Useful references</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#quick-guides">Quick guides</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tools">Tools</a><ul class="nav section-nav flex-column">
@@ -894,7 +950,7 @@ The lowest three lecture scores from the semester will be dropped.  Please bring
 </li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#span-style-color-red-acknowledgements-span"><span style="color:Red">Acknowledgements</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#acknowledgements"><span style="color:Red">Acknowledgements</span></a></li>
 </ul>
   </nav></div>
 
@@ -943,8 +999,8 @@ By Mark Neubauer
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=5b4479735964841361fd"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=5b4479735964841361fd"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
