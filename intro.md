@@ -28,7 +28,7 @@ __Note__: *This schedule will evolve throughout the semester*
 | Nov 09	| {doc}`_sources/Week_12`     | [HW 12](_sources/homework/Homework_12.ipynb) |                            |
 | Nov 16	| {doc}`_sources/Week_13`     | [HW 13](_sources/homework/Homework_13.ipynb) |                            |
 | Nov 23  | __FALL BREAK - NO CLASSES__ |                                        |                            |
-| Nove 30  | {doc}`_sources/Week_14`     | [HW 14]()                                       |                            |
+| Nove 30  | {doc}`_sources/Week_14`     | none]()                                       |                            |
 | Dec 07  | {doc}`_sources/Week_15`     |                                                 |                            |
 
 ## <span style="color:Red">Overview</span>
